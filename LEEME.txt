@@ -1,0 +1,16 @@
+CÁMARA IA NATURAL — PROTOTIPO INICIAL
+
+Este proyecto es una aplicación web progresiva (PWA) de prueba.
+Incluye vista previa de cámara, cambio entre cámara frontal/trasera,
+captura, selección de una foto y ajustes básicos de luz/contraste/color.
+
+IMPORTANTE:
+- Esta versión inicial NO contiene un modelo de inteligencia artificial.
+- Para usar la cámara desde Chrome, publicá los archivos en un sitio HTTPS.
+- Luego abrí la dirección HTTPS en Chrome > menú ⋮ > Instalar aplicación
+  (o "Agregar a pantalla principal", según la versión).
+- Esto crea una aplicación web instalable, no un APK nativo.
+- Para generar un APK real hará falta un paso posterior de empaquetado Android.
+
+No se envían fotos a ningún servidor en este prototipo; el procesamiento
+de los ajustes ocurre en el navegador del teléfono.
